@@ -8,7 +8,7 @@ Espace officiel de téléchargement des installateurs **Main Courante** pour **W
 
 - **Windows** : installez le fichier `.msi` ou `.exe` (*setup*).
   *(Si Windows SmartScreen affiche un avertissement, cliquez sur **Informations complémentaires** puis **Exécuter quand même**.)*
-- **macOS** : ouvrez le fichier `.dmg` correspondant à votre Mac (**aarch64** pour Apple Silicon M1–M4, **x86_64** pour Intel).
+- **macOS** : ouvrez le fichier `.dmg` universel (**universal**, compatible Apple Silicon M1–M4 et Intel).
   *(À la première ouverture, autorisez l'application dans **Réglages Système → Confidentialité et sécurité → Ouvrir quand même**.)*
 - **Ubuntu / Debian** :
   ```bash
