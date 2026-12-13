@@ -10,7 +10,13 @@ Espace officiel de téléchargement des installateurs **Main Courante** pour **W
   *(Si Windows SmartScreen affiche un avertissement, cliquez sur **Informations complémentaires** puis **Exécuter quand même**.)*
 - **macOS** : ouvrez le fichier `.dmg` universel (**universal**, compatible Apple Silicon M1–M4 et Intel).
   *(À la première ouverture, autorisez l'application dans **Réglages Système → Confidentialité et sécurité → Ouvrir quand même**.)*
-- **Ubuntu / Debian** :
+- **Ubuntu / Linux (`.AppImage` — recommandé, mises à jour automatiques incluses)** :
+  ```bash
+  chmod +x Main.Courante_*_amd64.AppImage
+  ./Main.Courante_*_amd64.AppImage
+  ```
+  *(Sur Ubuntu 24.04+, si l'AppImage ne se lance pas, installez une fois `sudo apt install libfuse2t64`.)*
+- **Ubuntu / Debian (paquet `.deb`)** :
   ```bash
   sudo apt install ./Main.Courante_*_amd64.deb
   ```
